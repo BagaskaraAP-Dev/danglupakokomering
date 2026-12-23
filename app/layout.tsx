@@ -31,6 +31,8 @@ export const metadata: Metadata = {
   },
   description:
     'Kenali sejarah, bahasa, marga, busana adat, kuliner, dan lagu Suku Komering bersama pemandu virtual Raka & Ratih. Dilengkapi penerjemah AI Basa Kumoring, kamus, generator jajuluk, kuis, dan chatbot.',
+  authors: [{ name: 'Bagaskara Amukti Palapa', url: 'https://mooncrust.my.id/bagaskara' }],
+  creator: 'Bagaskara Amukti Palapa',
   openGraph: {
     title: 'Dang Lupa ko Komering',
     description: 'Portal budaya Suku Komering berbasis AI — Vibe Coding IT Festival 2026.',
