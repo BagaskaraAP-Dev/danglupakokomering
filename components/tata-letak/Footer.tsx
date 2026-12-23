@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { DATA } from '@/lib/konten';
 import { fmtAngka } from '@/lib/teks';
+import { KreditPembuat } from './KreditPembuat';
 import { LogoBulat, MENU } from './Navbar';
 import { useKamus } from '../providers/KamusProvider';
 import { Tumpal } from '../ui/Tumpal';
@@ -57,6 +58,7 @@ export function Footer() {
         </div>
       </div>
       <p className="mt-12 text-center text-xs text-pasir">© 2026 Dang Lupa ko Komering · Tabik pun, tarima kasih!</p>
+      <KreditPembuat className="mt-1 px-4" />
     </footer>
   );
 }

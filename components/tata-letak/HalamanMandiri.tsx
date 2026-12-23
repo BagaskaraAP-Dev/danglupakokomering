@@ -3,6 +3,7 @@
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { KreditPembuat } from './KreditPembuat';
 import { LogoBulat } from './Navbar';
 
 const TAUTAN_KAKI = [
@@ -40,6 +41,7 @@ export function HalamanMandiri({ children, kembali }: { children: ReactNode; kem
             </Link>
           ))}
         </nav>
+        <KreditPembuat className="mt-2" />
       </footer>
     </>
   );
